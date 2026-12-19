@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/linken732453239-bot/namduong-dev1809-explain-your-job-to/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/leaderboard)
 [![reward](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/linken732453239-bot/namduong-dev1809-explain-your-job-to/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 
-Explain Your Job to Grandma in One Line
+Grandma, I type instructions into a box, and the box does tr
 
 ## Run it
 ```sh
